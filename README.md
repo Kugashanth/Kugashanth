@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://kugashanth.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=4f8cff" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kugashanth-thamotharakumar-41292b37b"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4f8cff" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kugashanth-thamotharakumar"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4f8cff" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@kugashanth1212"><img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=4f8cff" alt="Medium" /></a>
   <a href="mailto:kugashanth1212@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=22c3a6" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open%20to%20internships-2027-22c3a6?style=for-the-badge&labelColor=0d1117" alt="Open to internships 2027" />
 </p>
