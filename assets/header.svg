@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Kugashanth Thamotharakumar — Data Scientist, ML Engineer, Security Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d1a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#22c3a6"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22c3a6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22c3a6" stop-opacity=".16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c2a40" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="900" height="280" rx="14"/></clipPath>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#22c3a6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#22c3a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+    .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+    .prompt{fill:#22c3a6;font-size:15px}
+    .cmd{fill:#c9d1d9;font-size:15px}
+    .out{fill:#8b949e;font-size:15px}
+    .name{font-size:34px;font-weight:700;fill:#ffffff;letter-spacing:-.5px}
+    .ok{fill:#22c3a6}
+    .title{fill:#6e7b91;font-size:12px}
+    .cursor{fill:#22c3a6;animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .scanline{animation:scan 5s linear infinite}
+    @keyframes scan{from{transform:translateY(-90px)}to{transform:translateY(300px)}}
+    .ring{transform-origin:745px 150px;transform-box:view-box;animation:spin 18s linear infinite}
+    .ring2{transform-origin:745px 150px;transform-box:view-box;animation:spin 26s linear infinite reverse}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .pulse{transform-origin:745px 150px;transform-box:view-box;animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.06)}}
+    .rain{animation:fall 7s linear infinite;opacity:.22}
+    .rain.b{animation-duration:9s;animation-delay:-3s}
+    .rain.c{animation-duration:11s;animation-delay:-6s}
+    @keyframes fall{from{transform:translateY(-140px)}to{transform:translateY(300px)}}
+    .fade{opacity:0;animation:fadeIn .5s ease forwards}
+    @keyframes fadeIn{to{opacity:1}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="280" fill="url(#bg)"/>
+    <rect width="900" height="280" fill="url(#grid)" opacity=".55"/>
+
+    <!-- binary rain, right side -->
+    <g class="mono" font-size="11" fill="#22c3a6">
+      <text class="rain"   x="852" y="0"><tspan x="852" dy="14">1</tspan><tspan x="852" dy="14">0</tspan><tspan x="852" dy="14">1</tspan><tspan x="852" dy="14">1</tspan><tspan x="852" dy="14">0</tspan><tspan x="852" dy="14">0</tspan><tspan x="852" dy="14">1</tspan><tspan x="852" dy="14">0</tspan></text>
+      <text class="rain b" x="870" y="0"><tspan x="870" dy="14">0</tspan><tspan x="870" dy="14">1</tspan><tspan x="870" dy="14">0</tspan><tspan x="870" dy="14">1</tspan><tspan x="870" dy="14">1</tspan><tspan x="870" dy="14">0</tspan><tspan x="870" dy="14">1</tspan></text>
+      <text class="rain c" x="826" y="0"><tspan x="826" dy="14">1</tspan><tspan x="826" dy="14">1</tspan><tspan x="826" dy="14">0</tspan><tspan x="826" dy="14">1</tspan><tspan x="826" dy="14">0</tspan><tspan x="826" dy="14">1</tspan></text>
+    </g>
+
+    <!-- scanning beam -->
+    <rect class="scanline" x="0" y="0" width="900" height="90" fill="url(#scan)"/>
+
+    <!-- window bar -->
+    <rect width="900" height="34" fill="#0a101b" opacity=".9"/>
+    <circle cx="22" cy="17" r="6" fill="#ff5f57"/>
+    <circle cx="42" cy="17" r="6" fill="#febc2e"/>
+    <circle cx="62" cy="17" r="6" fill="#28c840"/>
+    <text x="450" y="22" text-anchor="middle" class="mono title">kugashanth@secure-shell: ~</text>
+    <rect y="34" width="900" height="1" fill="url(#accent)" opacity=".6"/>
+
+    <!-- terminal lines (revealed in sequence) -->
+    <g class="mono">
+      <g class="fade" style="animation-delay:.2s">
+        <text x="32" y="72"><tspan class="prompt">❯ </tspan><tspan class="cmd">whoami</tspan></text>
+      </g>
+      <g class="fade" style="animation-delay:.9s">
+        <text x="32" y="114" class="sans name">Kugashanth Thamotharakumar</text>
+      </g>
+      <g class="fade" style="animation-delay:1.6s">
+        <text x="32" y="152"><tspan class="prompt">❯ </tspan><tspan class="cmd">cat role.txt</tspan></text>
+        <text x="32" y="176" class="out">Data Scientist · ML Engineer · Security Enthusiast</text>
+      </g>
+      <g class="fade" style="animation-delay:2.4s">
+        <text x="32" y="214"><tspan class="prompt">❯ </tspan><tspan class="cmd">./scan --focus</tspan></text>
+      </g>
+      <g class="fade" style="animation-delay:3.0s">
+        <text x="32" y="238" class="out"><tspan class="ok">[✓]</tspan> forecasting  <tspan class="ok">[✓]</tspan> nlp  <tspan class="ok">[✓]</tspan> anomaly-detection  <tspan class="ok">[✓]</tspan> intrusion-detection</text>
+      </g>
+      <g class="fade" style="animation-delay:3.4s">
+        <text x="32" y="262"><tspan class="prompt">❯ </tspan></text>
+        <rect class="cursor" x="50" y="250" width="9" height="16"/>
+      </g>
+    </g>
+
+    <!-- shield emblem -->
+    <circle cx="745" cy="150" r="92" fill="url(#glow)"/>
+    <circle class="ring"  cx="745" cy="150" r="78" fill="none" stroke="#4f8cff" stroke-width="1.5" stroke-dasharray="4 10" opacity=".7"/>
+    <circle class="ring2" cx="745" cy="150" r="64" fill="none" stroke="#22c3a6" stroke-width="1" stroke-dasharray="30 14 4 14" opacity=".6"/>
+    <g class="pulse">
+      <path d="M745 100 L785 115 V148 C785 175 768 193 745 202 C722 193 705 175 705 148 V115 Z" fill="#0d1726" stroke="url(#accent)" stroke-width="2.5"/>
+      <rect x="731" y="146" width="28" height="22" rx="4" fill="url(#accent)"/>
+      <path d="M736 146 V138 a9 9 0 0 1 18 0 V146" fill="none" stroke="#4f8cff" stroke-width="3"/>
+      <circle cx="745" cy="155" r="3" fill="#0d1726"/>
+      <rect x="744" y="156" width="2" height="6" fill="#0d1726"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="899" height="279" rx="14" fill="none" stroke="#1f2d44"/>
+</svg>
